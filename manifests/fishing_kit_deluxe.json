@@ -1,0 +1,14 @@
+{
+  "kit_name": "Fishing Kit - Deluxe",
+  "version": "1.0",
+  "_comment": "Test manifest to exercise wrong_quantity and unexpected branches of verify_kit.py. Assumes inference photo contains the standard single-of-each kit. Expected results vs standard photo: wrong_quantity on hook_worm and worm_wacky (expects 2, photo has 1); unexpected on crankbait_red and craw (present in photo, omitted from manifest); correct on the remaining five.",
+  "components": {
+    "hook_worm": 2,
+    "hook_weedless": 1,
+    "hook_worm_large": 1,
+    "worm_wacky": 2,
+    "worm_texas": 1,
+    "weight": 1,
+    "crankbait_natural": 1
+  }
+}
