@@ -1,0 +1,15 @@
+{
+  "kit_name": "Fishing Kit - POC",
+  "version": "1.0",
+  "components": {
+    "hook_worm": 1,
+    "hook_weedless": 1,
+    "hook_worm_large": 1,
+    "worm_wacky": 1,
+    "worm_texas": 1,
+    "weight": 1,
+    "crankbait_red": 1,
+    "crankbait_natural": 1,
+    "craw": 1
+  }
+}

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# YOLOv8 / Ultralytics
+models/
+runs/
+*.pt
+*.onnx
+*.torchscript
+
+# Dataset — images and labels are not committed
+# Add your own data locally after cloning
+data/images/
+data/labels/
+
+# Label Studio
+label-studio-data/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Misc
+*.log
+*.tmp

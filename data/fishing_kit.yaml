@@ -1,0 +1,16 @@
+path: ./data
+train: images/train
+val: images/val
+
+nc: 9
+
+names:
+  0: hook_worm
+  1: hook_weedless
+  2: hook_worm_large
+  3: worm_wacky
+  4: worm_texas
+  5: weight
+  6: crankbait_red
+  7: crankbait_natural
+  8: craw
